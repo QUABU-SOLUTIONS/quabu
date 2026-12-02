@@ -40,6 +40,7 @@ import { jsmSlaRovoPortal } from "@/lib/jsm-sla-rovo-portal";
 import { jiraAdminAgent } from "@/lib/jira-admin-agent";
 import { customLanguageRebuild } from "@/lib/custom-language-rebuild";
 import { atlasCrmSmartMigrator } from "@/lib/atlas-crm-smart-migrator";
+import { beforeNowAiReports } from "@/lib/before-now-ai-reports";
 
 // Deterministic pseudo-random (SSR-safe): identical values on server and client.
 const seeded = (i: number, salt: number) => {
@@ -92,6 +93,7 @@ const AnimatedBlogBackground = () => {
 
 // Blog post data - titles/excerpts kept in English (editorial content)
 const blogPostsMeta = [
+  { ...beforeNowAiReports, categoryIcon: BookOpen, readTime: "4 min" },
   { ...atlasCrmSmartMigrator, categoryIcon: Newspaper, readTime: "3 min" },
   { ...customLanguageRebuild, categoryIcon: Newspaper, readTime: "3 min" },
   { ...jiraAdminAgent, categoryIcon: Newspaper, readTime: "2 min" },
@@ -167,6 +169,7 @@ const blogPostsMeta = [
 ];
 
 const blogPosts = [
+  { ...beforeNowAiReports, categoryIcon: BookOpen },
   { ...atlasCrmSmartMigrator, categoryIcon: Newspaper },
   { ...customLanguageRebuild, categoryIcon: Newspaper },
   { ...jiraAdminAgent, categoryIcon: Newspaper },

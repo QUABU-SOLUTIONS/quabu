@@ -19,6 +19,7 @@ import { jsmSlaRovoPortal } from "@/lib/jsm-sla-rovo-portal";
 import { jiraAdminAgent } from "@/lib/jira-admin-agent";
 import { customLanguageRebuild } from "@/lib/custom-language-rebuild";
 import { atlasCrmSmartMigrator } from "@/lib/atlas-crm-smart-migrator";
+import { beforeNowAiReports } from "@/lib/before-now-ai-reports";
 import { 
   ArrowLeft, 
   ArrowRight, 
@@ -36,6 +37,7 @@ import {
 
 // Blog post data (same as in Blog.tsx - in a real app, this would be in a shared data file or fetched from an API)
 export const blogPosts = [
+  { ...beforeNowAiReports, categoryIcon: BookOpen },
   { ...atlasCrmSmartMigrator, categoryIcon: Newspaper },
   { ...customLanguageRebuild, categoryIcon: Newspaper },
   { ...jiraAdminAgent, categoryIcon: Newspaper },
